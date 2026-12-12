@@ -12,7 +12,7 @@ This Backstage frontend plugin provides a marketplace-like experience for extend
 >
 > 🌐 **Bilingual**: Portuguese (BR) & English | 📱 **Responsive** | 🎨 **Neon Theme** | ⌨️ **Keyboard Navigation**
 
-### ▶️ [**OPEN PRESENTATION** 🎥]([./docs/presentation/index.html](https://kode3tech.github.io/k3t-backstage-plugin-frontend-addons/presentation/])
+### ▶️ [**OPEN PRESENTATION** 🎥](https://kode3tech.github.io/k3t-backstage-plugin-frontend-addons/presentation/)
 
 <details>
 <summary><strong>Presentation Details</strong></summary>
